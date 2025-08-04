@@ -1,0 +1,83 @@
+
+
+.sidebar {
+  width: 250px;
+  background: var(--primary-dark);
+  color: white;
+  padding: 1rem;
+  overflow-y: auto;
+  transition: width 0.3s ease;
+}
+
+.sidebar h3 {
+  margin: 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 0.5rem 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-radius: 4px;
+}
+
+.sidebar li:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.sidebar li.active {
+  background-color: var(--primary-light);
+}
+
+
+.online-user {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 5px;
+  transition: background 0.2s ease;
+}
+.online-user:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+.online-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: limegreen;
+  margin-right: 8px;
+}
+.room-list li,
+.online-user-list li {
+  cursor: pointer;
+}
+.room-list li.active {
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.2);
+}
+.empty {
+  font-size: 0.9rem;
+  color: #ccc;
+  padding-left: 5px;
+}
+
+
+.create-room-btn {
+  display: block;
+  margin-bottom: 8px;
+  background: #6a0dad;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.create-room-btn:hover {
+  background: #580c9e;
+}

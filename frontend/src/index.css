@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+:root {
+  --primary-color: #6c63ff;
+  --primary-light: #857eff;
+  --primary-dark: #4b47cc;
+  --secondary-color: #f4f4f8;
+}
+
+
+@media (max-width: 768px) {
+  .chat-container {
+    flex-direction: column;
+    height: 100vh;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .chat-area {
+    flex: 1;
+  }
+}
+
+
+@keyframes markerFade {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+.msg-marker {
+  animation: markerFade 0.3s ease-in-out forwards;
+}

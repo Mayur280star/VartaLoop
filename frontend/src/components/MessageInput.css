@@ -1,0 +1,119 @@
+
+.message-input {
+  display: flex;
+  padding: 0.8rem 1rem;
+  border-top: 1px solid #ddd;
+  background: rgba(251, 252, 250, 0.747);
+  gap: 0.5rem;
+}
+
+.message-input input[type="text"] {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #f0f0f0;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.message-input .upload-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+}
+
+.message-input button[type="submit"] {
+  background-color: var(--primary-color);
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 0 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.message-input button[type="submit"]:hover {
+  background-color: var(--primary-light);
+}
+
+
+.file-preview {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-right: 0.5rem;
+}
+
+.file-preview span {
+  font-size: 0.85rem;
+  color: #4b0082;
+  margin-right: 8px;
+}
+
+.remove-file {
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  color: #6a0dad;
+  cursor: pointer;
+}
+
+
+.message-input-container {
+  padding: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(75, 0, 130, 0.5);
+  display: flex;
+  flex-direction: column;
+}
+
+.file-preview {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.remove-file {
+  border: none;
+  background: none;
+  color: #ff7777;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 25px;
+  padding: 6px 12px;
+}
+
+.file-btn,
+.send-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #fff;
+  margin: 0 4px;
+}
+
+.text-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  padding: 6px;
+  font-size: 14px;
+}
